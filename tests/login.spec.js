@@ -11,7 +11,7 @@ const testData = readExcel(
   "Login_TestCases"
 );
 
-test.describe.configure({ mode: "serial" });
+test.desccribe.configure({ mode: "serial" });
 
 testData.forEach((data, index) => {
 
